@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+body {
+  background: radial-gradient(circle at 20% 30%, #141026, #030014 70%);
+  font-family: 'Inter', sans-serif;
+}
+
+.font-urbanist{
+  font-family: "Urbanist", sans-serif;
+}
+
+.first-of-bg{
+  background-image: url('../public/card-bg.webp');
+}
+.wrapper {
+    margin: 0 24px;
+}
+@media (min-width: 768px) {
+   .wrapper{
+       margin: 0 40px;
+    }
+}
+@media (min-width: 1024px) {
+   .wrapper{
+        margin: 0 40px;  
+    }
+}
+
+@media (min-width: 1280px) {
+   .wrapper{
+        margin: 0 40px;   
+    }
+}
+
+
+@media (min-width: 1440px) {
+   .wrapper{
+        max-width: 1350px;
+        margin: 0 auto; 
+    }
+}
